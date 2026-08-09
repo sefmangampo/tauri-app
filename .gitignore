@@ -1,34 +1,19 @@
 ```
 # Dependencies
 node_modules/
-vendor/
-
-# Build artifacts
-dist/
-build/
-target/
-
-# Tauri specific
-src-tauri/target/
-
-# Logs
-*.log
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor
-.vscode/
-.idea/
-*.swp
-*.swo
+# Logs and temp files
+*.log
 *.tmp
 
-# OS
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
 
 # Python
 __pycache__/
@@ -36,18 +21,42 @@ __pycache__/
 *.pyo
 *.pyd
 .Python
-*.so
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
 .coverage
+coverage/
 htmlcov/
-.coverage.*
+.nyc_output/
+coverage-final.json
+
+# IDE
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Testing
 .pytest_cache/
 .mypy_cache/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+*.log
 
-# Node
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Rust (for Tauri)
-Cargo.lock
+# CI
+.github/
+.circleci/
+.travis.yml
+.jenkins
 ```
